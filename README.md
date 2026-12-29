@@ -1,4 +1,4 @@
-> This os is no longer in progress
+> This os is no longer in progress.  
 > Check out my new OS at https://github.com/EFI64-DOS/system instead!
 
 # ER-DISKOS UEFI JVM
