@@ -1,3 +1,6 @@
+> This os is no longer in progress
+> Check out my new OS at https://github.com/EFI64-DOS/system instead!
+
 # ER-DISKOS UEFI JVM
 [![Build using CMake](https://github.com/QIU2014/ER-DISKOS/actions/workflows/cmake-multi-platform.yml/badge.svg)](https://github.com/QIU2014/ER-DISKOS/actions/workflows/cmake-multi-platform.yml)
 
